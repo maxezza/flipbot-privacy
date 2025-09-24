@@ -19,4 +19,4 @@ FlipBot **does not authenticate eBay users** (no user OAuth) and **does not coll
 - No public website, no cookies, no trackers.
 
 ## Contact
-For any question or request, contact: **<CONTACT_EMAIL>**
+For any question or request, contact: **<perazzamaximepro@gmail.com>**
