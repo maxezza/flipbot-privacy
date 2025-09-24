@@ -19,4 +19,4 @@ FlipBot **n’authentifie aucun utilisateur eBay** (pas d’OAuth utilisateur) e
 - Pas de site public, pas de cookies, pas de trackers.
 
 ## Contact
-Pour toute question ou demande : **<CONTACT_EMAIL>**
+Pour toute question ou demande : **<perazzamaximepro@gmail.com>**
